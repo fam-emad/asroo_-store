@@ -1,3 +1,4 @@
+import 'package:asro_flutter/core/app/env_variables.dart';
 import 'package:flutter/material.dart';
 
 class AsrooStore extends StatelessWidget {
@@ -8,6 +9,7 @@ class AsrooStore extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Flutter Demo',
+      debugShowCheckedModeBanner: EnvVariables.instance.debugmode,
       theme: ThemeData(
  
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
